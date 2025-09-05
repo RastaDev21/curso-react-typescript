@@ -1,3 +1,10 @@
+import { Link } from "react-router-dom";
+
 export const Dashboard = () => {
-  return <p>DashBoard</p>;
+  return (
+    <div>
+      <p>DashBoard</p>
+      <Link to={"/entrar"}>Login</Link>
+    </div>
+  );
 };
